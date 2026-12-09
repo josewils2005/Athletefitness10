@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import sqlite3
@@ -13,7 +12,7 @@ st.set_page_config(
 )
 
 
-# DATABASE CONNECTION
+# DATABASE CONNECTIONmysql -u root -p
 def get_connection(db_type):
 
     if db_type == "SQLite":
